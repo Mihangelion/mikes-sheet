@@ -1,0 +1,27 @@
+{
+  "id": "mikes-sheet",
+  "title": "Mike's Mobile Sheet (PF2e, v13)",
+  "description": "A simple mobile-friendly character sheet for Pathfinder 2e, compatible with Foundry VTT v13.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Mike",
+      "discord": "",
+      "url": ""
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": ["scripts/mikes-sheet.js"],
+  "styles": ["styles/mikes-sheet.css"],
+  "dependencies": [
+    {
+      "id": "pf2e",
+      "type": "system"
+    }
+  ],
+  "manifest": "https://github.com/Mihangelion/mikes-sheet/module.json",
+  "download": "https://github.com/Mihangelion/mikes-sheet/mikes-sheet.zip"
+}

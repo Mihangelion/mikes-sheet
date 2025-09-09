@@ -1,0 +1,34 @@
+<form class="mobile-sheet flexcol">
+  <header class="sheet-header">
+    <h2>{{actor.name}}</h2>
+    <div>HP: {{hp.value}} / {{hp.max}}</div>
+    <div>AC: {{ac}}</div>
+  </header>
+
+  <section class="sheet-body">
+    <button type="button" class="roll-d20">🎲 Roll d20</button>
+    <button type="button" class="open-mobile-view">📱 Open Mobile View</button>
+
+    <h3>Strikes</h3>
+    <ul>
+      {{#each strikes as |strike i|}}
+      <li>
+        <button type="button" class="roll-strike" data-index="{{i}}">
+          ⚔️ {{strike.label}}
+        </button>
+      </li>
+      {{/each}}
+    </ul>
+
+    <h3>Skills</h3>
+    <ul>
+      {{#each skills}}
+      <li>
+        <button type="button" class="roll-skill" data-slug="{{slug}}">
+          🎯 {{label}} ({{modifier}})
+        </button>
+      </li>
+      {{/each}}
+    </ul>
+  </section>
+</form>

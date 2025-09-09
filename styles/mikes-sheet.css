@@ -1,0 +1,32 @@
+.mobile-sheet {
+  font-size: 1.2rem;
+  padding: 1rem;
+  text-align: center;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.mobile-sheet h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.mobile-sheet .hp-display {
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+.mobile-sheet button {
+  font-size: 1.4rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  border: none;
+  margin: 0.25rem;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+.mobile-sheet button:active {
+  background: #1d4ed8;
+}
